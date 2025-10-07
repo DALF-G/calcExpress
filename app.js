@@ -17,6 +17,10 @@ app.use(cors())
 const calc = require('./route/calc')
 app.use("/api/calculator", calc)
 
+// specifiy the routes for calculating simple interest
+const simpleInterest = require('./route/simpleInterest')
+app.use("/api",simpleInterest)
+
 app.listen(PORT,()=>{
     console.log("Server running on port 3000")
 })

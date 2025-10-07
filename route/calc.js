@@ -27,6 +27,12 @@ router.post('/multiply',(req,res)=>{
     res.json({message:"multiplication successful",result:mult});
 })
 
+router.post('/simpleInterest',(req,res)=>{
+    const {principle, rate, time} = req.body
+    const simpleInterest = (principle * rate * time) / 100
+    res.json({message: "Simple Interest calculated successfully", principle, rate, time, result: simpleInterest})
+})
+
 
 // export the router to make it accessible all aver the application
 module.exports = router;
